@@ -1,0 +1,11 @@
+{
+  "id": "",
+  "name": "民事诉讼可视化",
+  "version": "",
+  "description": "将案件事实或法律关系转化为Mermaid图表或结构化表格。触发：画案情时间轴/法律关系图/诉讼流程图/可视化图表/生成攻防对比表。不触发：分析证据三性——调用证据分析技能；写答辩状——调用文书生成技能。",
+  "author": "",
+  "tags": "",
+  "skillType": "builtin",
+  "skillSource": "",
+  "skillSourceName": ""
+}
